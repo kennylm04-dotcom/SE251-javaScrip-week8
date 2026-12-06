@@ -1,0 +1,20 @@
+.output {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 64px;
+    font-weight: bold;
+    display: none;
+}
+
+form {
+    display: grid;
+    grid-template-columns: minmax(100px, max-content) auto;
+    grid-template-rows: min-content;
+}
+
+button {
+    margin-top: 30px;
+}
+
+label {
+    margin-right: 20px;
+}
